@@ -88,5 +88,13 @@
             </div>
         </div>
     </footer>
+    <script>
+        const navCheck = document.getElementById('check');
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                if (navCheck) navCheck.checked = false;
+            });
+        });
+    </script>
 </body>
 </html>
